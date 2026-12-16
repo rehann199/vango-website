@@ -31,7 +31,7 @@ React · Vite · CSS design tokens · Firebase Hosting
 | **Project** | Marketing site for the Vango app |
 | **Pages** | Home, About, Contact, Privacy and Terms |
 | **Themes** | Light and dark |
-| **Hand-off** | Sign-in, demo and invitation links open the web app under the same domain |
+| **Hand-off** | Sign-in and invitation links open the web app under the same domain |
 
 
 ## Key Features
@@ -71,7 +71,7 @@ More: [docs/ENGINEERING_CHALLENGES.md](docs/ENGINEERING_CHALLENGES.md).
 flowchart LR
     V[Visitor] --> S[React site]
     S --> P[Public pages]
-    S -->|sign-in, demo, invite| A[Flutter web app]
+    S -->|sign-in, invite| A[Flutter web app]
 ```
 
 Details: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).

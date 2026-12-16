@@ -20,7 +20,7 @@ flowchart TD
 flowchart LR
     V[Visitor] --> S[React site]
     S --> P[Public pages]
-    S -->|sign-in, demo, invite| A[Flutter web app]
+    S -->|sign-in, invite| A[Flutter web app]
 ```
 
 ## 3. Responsibilities

@@ -25,4 +25,4 @@ The website explains what Vango does and sends people into the app when they are
 | Project | Marketing site for the Vango app |
 | Pages | Home, About, Contact, Privacy and Terms |
 | Themes | Light and dark |
-| Hand-off | Sign-in, demo and invitation links open the web app under the same domain |
+| Hand-off | Sign-in and invitation links open the web app under the same domain |
